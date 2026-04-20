@@ -37,9 +37,9 @@ Current retained rest counts in `4244171_normalized/`:
 The normalized derivative can be rebuilt from the raw EDF dump with:
 
 ```bash
-python /Users/user/projects/EEG-playground/4244171_normalized/build_from_raw.py \
-  /Users/user/projects/EEG-playground/4244171 \
-  /Users/user/projects/EEG-playground/4244171_normalized
+python 4244171_normalized/build_from_raw.py \
+  4244171 \
+  4244171_normalized
 ```
 
 See `4244171_normalized/README.md` for detailed preprocessing, exclusion rationale, and manifest descriptions.
