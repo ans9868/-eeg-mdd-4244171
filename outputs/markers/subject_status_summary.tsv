@@ -1,0 +1,46 @@
+subject	group	EC_file	EO_file	EC_status	EO_status	EC_status_nonzero	EO_status_nonzero
+MDD S1	MDD	MDD S1 EC.edf	MDD S1 EO.edf	present	present	272	191
+MDD S10	MDD	MDD S10 EC.edf	MDD S10 EO.edf	present	present	50	173
+MDD S11	MDD	MDD S11 EC.edf	MDD S11 EO.edf	present	present	180	132
+MDD S12	MDD	MDD S12 EC.edf	MDD S12 EO.edf	present	present	132	136
+MDD S13	MDD	MDD S13 EC.edf	MDD S13 EO.edf	present	present	171	101
+MDD S14	MDD	MDD S14 EC.edf	MDD S14 EO.edf	present	present	18	100
+MDD S15	MDD	MDD S15 EC.edf	MDD S15 EO.edf	present	present	223	39
+MDD S16	MDD	MDD S16 EC.edf	MDD S16 EO.edf	present	present	81	199
+MDD S17	MDD	MDD S17 EC.edf	MDD S17 EO.edf	present	present	36	12
+MDD S18	MDD	MDD S18 EC.edf	MDD S18 EO.edf	present	present	136	228
+MDD S19	MDD	MDD S19 EC.edf	MDD S19 EO.edf	present	present	153	118
+MDD S2	MDD	MDD S2 EC.edf	MDD S2 EO.edf	present	present	183	86
+MDD S20	MDD	MDD S20 EC.edf	MDD S20 EO.edf	absent	present		72
+MDD S21	MDD	MDD S21 EC.edf	MDD S21 EO.edf	present	present	128	78
+MDD S22	MDD	MDD S22 EC.edf	MDD S22 EO.edf	present	present	207	250
+MDD S23	MDD	MDD S23 EC.edf	MDD S23 EO.edf	present	present	186	52
+MDD S24	MDD	MDD S24 EC.edf	MDD S24 EO.edf	present	present	175	137
+MDD S25	MDD	MDD S25 EC.edf	MDD S25 EO.edf	present	present	62	44
+MDD S26	MDD	MDD S26 EC.edf	MDD S26 EO.edf	present	absent	153	
+MDD S27	MDD	MDD S27 EC.edf	MDD S27 EO.edf	present	present	244	193
+MDD S28	MDD	MDD S28 EC.edf	MDD S28 EO.edf	absent	present		244
+MDD S3	MDD	MDD S3 EC.edf	MDD S3 EO.edf	present	present	165	202
+MDD S4	MDD	MDD S4 EC.edf	MDD S4 EO.edf	present	present	93	159
+MDD S5	MDD	MDD S5 EC.edf	MDD S5 EO.edf	present	present	141	103
+MDD S6	MDD	MDD S6 EC.edf	MDD S6 EO.edf	present	absent	133	
+MDD S7	MDD	MDD S7 EC.edf	MDD S7 EO.edf	present	present	165	135
+MDD S8	MDD	MDD S8 EC.edf	MDD S8 EO.edf	absent	present		221
+MDD S9	MDD	MDD S9 EC.edf	MDD S9 EO.edf	present	present	115	112
+MDD W29	MDD	MDD W29 EC.edf	MDD W29 EO.edf	present	present	47	251
+MDD W30	MDD	MDD W30 EC.edf	MDD W30 EO.edf	present	present	264	90
+S1	Control	S1 EC.edf	S1 EO.edf	absent	absent		
+S10	Control	S10  EC.edf	S10  EO.edf	absent	absent		
+S11	Control	S11  EC.edf	S11  EO.edf	absent	absent		
+S12	Control	S12  EC.edf	S12  EO.edf	absent	absent		
+S13	Control	S13  EC.edf	S13  EO.edf	absent	absent		
+S14	Control	S14  EC.edf	S14  EO.edf	absent	absent		
+S15	Control	S15  EC.edf	S15  EO.edf	absent	absent		
+S2	Control	S2 EC.edf	S2  EO.edf	absent	absent		
+S3	Control	S3  EC.edf	S3  EO.edf	absent	absent		
+S4	Control	S4  EC.edf	S4  EO.edf	absent	absent		
+S5	Control	S5  EC.edf	S5  EO.edf	absent	absent		
+S6	Control	S6  EC.edf	S6  EO.edf	absent	absent		
+S7	Control	S7  EC.edf	S7  EO.edf	absent	absent		
+S8	Control	S8  EC.edf		absent			
+S9	Control	S9  EC.edf	S9  EO.edf	absent	absent		

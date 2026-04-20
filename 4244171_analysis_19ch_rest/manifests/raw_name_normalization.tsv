@@ -1,0 +1,8 @@
+source_name	normalized_name	reason
+6921143_H S15 EO.edf	H S15 EO.edf	stripped numeric prefix
+6921959_H S15 EO.edf	H S15 EO.edf	stripped numeric prefix
+MDD S1  EO.edf	MDD S1 EO.edf	collapsed repeated spaces
+MDD S11  EC.edf	MDD S11 EC.edf	collapsed repeated spaces
+MDD S2  EC.edf	MDD S2 EC.edf	collapsed repeated spaces
+MDD S24  EC.edf	MDD S24 EC.edf	collapsed repeated spaces
+MDD S7  EC.edf	MDD S7 EC.edf	collapsed repeated spaces
