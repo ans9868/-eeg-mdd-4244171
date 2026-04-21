@@ -1,0 +1,48 @@
+# 4244171 Normalized BIDS Conversion
+
+This directory is a BIDS-organized conversion of the normalized 4244171 resting-state EEG derivative.
+
+Important provenance note:
+
+- this BIDS dataset was created from `4244171_normalized`, not directly from the raw flat EDF dump
+- the source derivative already applied duplicate handling, subject exclusions, rest-only selection, and channel standardization
+- because raw EEG-BIDS does not accept FIF as a recording format, the source FIF recordings were exported to EDF during this conversion
+
+## Subject Mapping Rule
+
+Canonical BIDS subject IDs were assigned deterministically as:
+
+1. controls first, ascending by numeric subject number
+2. MDD second, ascending by numeric subject number
+
+Group is stored in `participants.tsv` and is not encoded into the BIDS subject identifier.
+
+## Counts
+
+- controls: `29`
+- MDD: `32`
+- total participants: `61`
+- eyes-closed recordings present: `56`
+- eyes-open recordings present: `59`
+- participants missing one condition: `7`
+
+## Condition Encoding
+
+- `EC_raw.fif` -> `task-eyesclosed`
+- `EO_raw.fif` -> `task-eyesopen`
+
+## Metadata Files
+
+- `participants.tsv`: BIDS-style participant metadata
+- `participants.json`: field descriptions for `participants.tsv`
+- `sourcedata/subject_metadata.csv`: richer provenance table including original source names and source paths
+
+## Known Missing Conditions
+
+- `sub-012` / `H_S12` (`control`): eyesclosed=no, eyesopen=yes
+- `sub-018` / `H_S18` (`control`): eyesclosed=no, eyesopen=yes
+- `sub-025` / `H_S25` (`control`): eyesclosed=yes, eyesopen=no
+- `sub-033` / `MDD_S04` (`mdd`): eyesclosed=no, eyesopen=yes
+- `sub-036` / `MDD_S07` (`mdd`): eyesclosed=yes, eyesopen=no
+- `sub-040` / `MDD_S12` (`mdd`): eyesclosed=no, eyesopen=yes
+- `sub-044` / `MDD_S16` (`mdd`): eyesclosed=no, eyesopen=yes

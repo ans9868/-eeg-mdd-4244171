@@ -1,0 +1,66 @@
+source_name	normalized_name	group	subject_label	subject_number	condition	reason	reason_detail
+H S1 TASK.edf	H S1 TASK.edf	Control	H S1	1	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S2 TASK.edf	H S2 TASK.edf	Control	H S2	2	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S3 TASK.edf	H S3 TASK.edf	Control	H S3	3	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S4 TASK.edf	H S4 TASK.edf	Control	H S4	4	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S5 TASK.edf	H S5 TASK.edf	Control	H S5	5	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S6 TASK.edf	H S6 TASK.edf	Control	H S6	6	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S7 TASK.edf	H S7 TASK.edf	Control	H S7	7	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S8 TASK.edf	H S8 TASK.edf	Control	H S8	8	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S9 TASK.edf	H S9 TASK.edf	Control	H S9	9	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S10 TASK.edf	H S10 TASK.edf	Control	H S10	10	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S11 TASK.edf	H S11 TASK.edf	Control	H S11	11	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S12 TASK.edf	H S12 TASK.edf	Control	H S12	12	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S13 TASK.edf	H S13 TASK.edf	Control	H S13	13	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S14 TASK.edf	H S14 TASK.edf	Control	H S14	14	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S15 TASK.edf	H S15 TASK.edf	Control	H S15	15	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S16 TASK.edf	H S16 TASK.edf	Control	H S16	16	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S17 TASK.edf	H S17 TASK.edf	Control	H S17	17	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S18 TASK.edf	H S18 TASK.edf	Control	H S18	18	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S19 TASK.edf	H S19 TASK.edf	Control	H S19	19	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S22 TASK.edf	H S22 TASK.edf	Control	H S22	22	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S23 TASK.edf	H S23 TASK.edf	Control	H S23	23	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S24 TASK.edf	H S24 TASK.edf	Control	H S24	24	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S25 TASK.edf	H S25 TASK.edf	Control	H S25	25	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S26 TASK.edf	H S26 TASK.edf	Control	H S26	26	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S27 TASK.edf	H S27 TASK.edf	Control	H S27	27	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S28 TASK.edf	H S28 TASK.edf	Control	H S28	28	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S29 TASK.edf	H S29 TASK.edf	Control	H S29	29	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+H S30 EC.edf	H S30 EC.edf	Control	H S30	30	EC	excluded_suspected_duplicate_subject	excluded in favor of H S27 because raw EC/EO/TASK hashes match across subject IDs
+H S30 EO.edf	H S30 EO.edf	Control	H S30	30	EO	excluded_suspected_duplicate_subject	excluded in favor of H S27 because raw EC/EO/TASK hashes match across subject IDs
+H S30 TASK.edf	H S30 TASK.edf	Control	H S30	30	TASK	excluded_suspected_duplicate_subject	excluded in favor of H S27 because raw EC/EO/TASK hashes match across subject IDs
+MDD S1 TASK.edf	MDD S1 TASK.edf	MDD	MDD S1	1	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S2 TASK.edf	MDD S2 TASK.edf	MDD	MDD S2	2	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S3 TASK.edf	MDD S3 TASK.edf	MDD	MDD S3	3	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S4 TASK.edf	MDD S4 TASK.edf	MDD	MDD S4	4	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S5 TASK.edf	MDD S5 TASK.edf	MDD	MDD S5	5	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S6 TASK.edf	MDD S6 TASK.edf	MDD	MDD S6	6	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S7 TASK.edf	MDD S7 TASK.edf	MDD	MDD S7	7	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S8 TASK.edf	MDD S8 TASK.edf	MDD	MDD S8	8	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S10 TASK.edf	MDD S10 TASK.edf	MDD	MDD S10	10	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S11 TASK.edf	MDD S11 TASK.edf	MDD	MDD S11	11	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S12 TASK.edf	MDD S12 TASK.edf	MDD	MDD S12	12	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S13 TASK.edf	MDD S13 TASK.edf	MDD	MDD S13	13	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S14 TASK.edf	MDD S14 TASK.edf	MDD	MDD S14	14	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S15 TASK.edf	MDD S15 TASK.edf	MDD	MDD S15	15	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S16 TASK.edf	MDD S16 TASK.edf	MDD	MDD S16	16	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S17 TASK.edf	MDD S17 TASK.edf	MDD	MDD S17	17	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S18 TASK.edf	MDD S18 TASK.edf	MDD	MDD S18	18	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S19 TASK.edf	MDD S19 TASK.edf	MDD	MDD S19	19	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S20 TASK.edf	MDD S20 TASK.edf	MDD	MDD S20	20	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S21 TASK.edf	MDD S21 TASK.edf	MDD	MDD S21	21	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S22 TASK.edf	MDD S22 TASK.edf	MDD	MDD S22	22	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S23 TASK.edf	MDD S23 TASK.edf	MDD	MDD S23	23	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S24 TASK.edf	MDD S24 TASK.edf	MDD	MDD S24	24	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S25 TASK.edf	MDD S25 TASK.edf	MDD	MDD S25	25	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S26 TASK.edf	MDD S26 TASK.edf	MDD	MDD S26	26	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S27 TASK.edf	MDD S27 TASK.edf	MDD	MDD S27	27	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S28 TASK.edf	MDD S28 TASK.edf	MDD	MDD S28	28	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S29 TASK.edf	MDD S29 TASK.edf	MDD	MDD S29	29	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S30 TASK.edf	MDD S30 TASK.edf	MDD	MDD S30	30	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S31 TASK.edf	MDD S31 TASK.edf	MDD	MDD S31	31	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S32 TASK.edf	MDD S32 TASK.edf	MDD	MDD S32	32	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S33 TASK.edf	MDD S33 TASK.edf	MDD	MDD S33	33	TASK	excluded_non_rest_condition	TASK is not retained in the rest-only derivative
+MDD S34 EC.edf	MDD S34 EC.edf	MDD	MDD S34	34	EC	excluded_suspected_duplicate_subject	excluded in favor of MDD S33 because raw EC/EO/TASK hashes match across subject IDs
+MDD S34 EO.edf	MDD S34 EO.edf	MDD	MDD S34	34	EO	excluded_suspected_duplicate_subject	excluded in favor of MDD S33 because raw EC/EO/TASK hashes match across subject IDs
+MDD S34 TASK.edf	MDD S34 TASK.edf	MDD	MDD S34	34	TASK	excluded_suspected_duplicate_subject	excluded in favor of MDD S33 because raw EC/EO/TASK hashes match across subject IDs
