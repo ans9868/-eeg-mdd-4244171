@@ -1,0 +1,29 @@
+{
+  "participant_id": {
+    "Description": "Canonical BIDS participant identifier assigned during conversion."
+  },
+  "group": {
+    "Description": "Diagnostic group preserved from the normalized source derivative.",
+    "Levels": {
+      "control": "Healthy control participant.",
+      "mdd": "Major depressive disorder participant."
+    }
+  },
+  "original_subject_id": {
+    "Description": "Original subject identifier from the normalized source derivative."
+  },
+  "has_eyesclosed": {
+    "Description": "Whether an eyes-closed resting-state recording is present for this participant.",
+    "Levels": {
+      "yes": "Eyes-closed recording present.",
+      "no": "Eyes-closed recording absent."
+    }
+  },
+  "has_eyesopen": {
+    "Description": "Whether an eyes-open resting-state recording is present for this participant.",
+    "Levels": {
+      "yes": "Eyes-open recording present.",
+      "no": "Eyes-open recording absent."
+    }
+  }
+}

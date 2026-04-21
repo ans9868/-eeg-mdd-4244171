@@ -1,0 +1,19 @@
+{
+  "Name": "4244171 Normalized Rest EEG BIDS Conversion",
+  "BIDSVersion": "1.11.1",
+  "DatasetType": "raw",
+  "GeneratedBy": [
+    {
+      "Name": "build_bids_from_normalized.py",
+      "Version": "1.0.0",
+      "Description": "Converts the normalized 4244171 rest-only FIF derivative into an EEG-BIDS-style EDF dataset."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "file:///Volumes/CrucialX6/Home/bigData/4244171_normalized",
+      "Description": "Normalized rest-only derivative with EO/EC FIF files built from the flat 4244171 EDF dump."
+    }
+  ],
+  "License": "n/a"
+}

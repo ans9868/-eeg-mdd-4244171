@@ -1,0 +1,6 @@
+2026-04-20
+- Created initial BIDS conversion from `4244171_normalized`.
+- Exported source FIF recordings into EDF to satisfy accepted raw EEG-BIDS recording formats.
+- Assigned canonical participant identifiers with controls first and MDD second.
+- Wrote `participants.tsv`, `participants.json`, and `sourcedata/subject_metadata.csv`.
+- Converted 61 participants into the BIDS tree.

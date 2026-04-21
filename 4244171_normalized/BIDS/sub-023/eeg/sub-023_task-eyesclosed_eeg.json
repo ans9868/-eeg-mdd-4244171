@@ -1,0 +1,10 @@
+{
+  "TaskName": "eyesclosed",
+  "SamplingFrequency": 256.0,
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGReference": "Linked ears (LE), inferred from source channel names ending in '-LE'.",
+  "RecordingType": "continuous",
+  "EEGChannelCount": 19,
+  "EEGPlacementScheme": "International 10-20 system (19-channel subset)"
+}
